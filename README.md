@@ -1,13 +1,13 @@
 <img align="left" width="190" src="https://github.com/maharshisrk.png" alt="Maharshi Patel" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=1500&pause=100000&color=F0F6FC&vCenter=true&repeat=false&width=520&height=55&lines=Hi%2C+I%27m+Maharshi+Patel" />
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=1500&pause=100000&color=1F2328&vCenter=true&repeat=false&width=520&height=55&lines=Hi%2C+I%27m+Maharshi+Patel" alt="Hi, I'm Maharshi Patel" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=1500&pause=100000&color=A5D6FF&vCenter=true&repeat=false&width=520&height=55&lines=Hi%2C+I%27m+Maharshi+Patel" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=1500&pause=100000&color=0A3069&vCenter=true&repeat=false&width=520&height=55&lines=Hi%2C+I%27m+Maharshi+Patel" alt="Hi, I'm Maharshi Patel" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=9198A1&vCenter=true&width=520&lines=Cloud+%26+DevOps+%C2%B7+AWS+%C2%B7+Terraform+%C2%B7+Kubernetes;Ex+Systems+Admin%2C+now+at+Northeastern;Open+to+2027+co-ops+and+internships" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=57606A&vCenter=true&width=520&lines=Cloud+%26+DevOps+%C2%B7+AWS+%C2%B7+Terraform+%C2%B7+Kubernetes;Ex+Systems+Admin%2C+now+at+Northeastern;Open+to+2027+co-ops+and+internships" alt="Typing intro" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=79A6D9&vCenter=true&width=520&lines=Cloud+%26+DevOps+%C2%B7+AWS+%C2%B7+Terraform+%C2%B7+Kubernetes;Ex+Systems+Admin%2C+now+at+Northeastern;Open+to+2027+co-ops+and+internships" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=3B5B85&vCenter=true&width=520&lines=Cloud+%26+DevOps+%C2%B7+AWS+%C2%B7+Terraform+%C2%B7+Kubernetes;Ex+Systems+Admin%2C+now+at+Northeastern;Open+to+2027+co-ops+and+internships" alt="Typing intro" />
 </picture>
 
 Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
@@ -15,7 +15,7 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maharshipatel49/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Patel.maharshiv@northeastern.edu)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/Maharshi_srk)
-![Profile views](https://komarev.com/ghpvc/?username=maharshisrk&label=Profile%20views&color=1F2328&style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=maharshisrk&label=Profile%20views&color=0A3069&style=for-the-badge)
 
 <br clear="left"/>
 
