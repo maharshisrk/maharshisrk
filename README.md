@@ -73,7 +73,7 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 
 ### AI-Augmented Kubernetes Incident Response Platform
 
-<img src="https://img.shields.io/badge/Team_project-Completed-1F883D?style=flat-square&labelColor=0A3069" alt="Team project, completed" />
+<img src="https://img.shields.io/badge/Team_project-Completed-2EA44F?style=flat-square" alt="Team project, completed" />
 
 Finding the cause of a Kubernetes incident means checking several tools by hand. This platform gathers logs, metrics and cluster state and posts a **root-cause analysis with sources to Slack**.
 
@@ -90,7 +90,7 @@ Finding the cause of a Kubernetes incident means checking several tools by hand.
 
 ### Airline Intelligence
 
-<img src="https://img.shields.io/badge/Team_project-Built_in_11_days-1F883D?style=flat-square&labelColor=0A3069" alt="Team project, built in 11 days" />
+<img src="https://img.shields.io/badge/Team_project-Built_in_11_days-0969DA?style=flat-square" alt="Team project, built in 11 days" />
 
 Serverless analytics on US flight data, with a model that predicts delays and a dashboard to explore the results.
 
