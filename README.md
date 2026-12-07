@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A3069,50:2F81F7,100:1F883D&height=110&section=header" width="100%" alt="" />
+
 <img align="left" width="190" src="https://github.com/maharshisrk.png" alt="Maharshi Patel" />
 
 <picture>
@@ -19,7 +21,10 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 
 <br clear="left"/>
 
----
+> [!IMPORTANT]
+> Open to **cloud, DevOps or SRE co-ops and internships** for **spring or summer 2027**.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A3069,50:2F81F7,100:1F883D&height=3&section=header" width="100%" alt="" />
 
 ## About me
 
@@ -32,7 +37,6 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 - Studying for a **Master's in Informatics** at Northeastern, graduating Dec 2027
 - Building an **AI-assisted Kubernetes incident response platform** on AWS EKS
 - Learning **AWS architecture**, with the goal of becoming a cloud architect
-- Open to **cloud, DevOps or SRE co-ops and internships** for **spring or summer 2027**
 
 </td>
 <td width="50%" valign="top">
@@ -40,17 +44,25 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 ### Before this
 
 - **3 years as a Systems Administrator** at Krivy Commerce, running AWS and Linux in production
-- Cut incident response time from **45 minutes to under 15** with CloudWatch monitoring
-- Lowered AWS spend by **25%** by moving apps onto Docker and Kubernetes
 - Started out as a **mechanical engineer** in the automotive industry, working with Tata Motors and Ford
 
 </td>
 </tr>
 </table>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Incident_response-45_min_%E2%86%92_under_15-1F883D?style=for-the-badge&labelColor=0A3069" alt="Incident response 45 min to under 15" />
+  <img src="https://img.shields.io/badge/AWS_spend-25%25_lower-1F883D?style=for-the-badge&labelColor=0A3069" alt="AWS spend 25% lower" />
+  <img src="https://img.shields.io/badge/Recovery_time-40%25_faster-1F883D?style=for-the-badge&labelColor=0A3069" alt="Recovery time 40% faster" />
+</p>
+
+> [!NOTE]
 > **Ask me about:** AWS, Linux servers, Terraform, or moving apps to Docker and Kubernetes
->
+
+> [!TIP]
 > **Outside work:** I play cricket and pickleball, game on my PS5, cook, and travel whenever I can
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A3069,50:2F81F7,100:1F883D&height=3&section=header" width="100%" alt="" />
 
 ## Featured projects
 
@@ -59,23 +71,25 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 <td width="50%" valign="top">
 
 ### AI-Augmented Kubernetes Incident Response Platform
-`In progress`
 
-Finding the cause of a Kubernetes incident means checking several tools by hand. This platform gathers logs, metrics and cluster state for you and posts a **root-cause analysis with sources to Slack**.
+<img src="https://img.shields.io/badge/Status-In_progress-BF8700?style=flat-square" alt="In progress" />
+
+Finding the cause of a Kubernetes incident means checking several tools by hand. This platform gathers logs, metrics and cluster state and posts a **root-cause analysis with sources to Slack**.
 
 - Pulls context from **Prometheus, Loki and the Kubernetes API**
 - Automatic fixes only run if they are on an **allowlist**
 - Infrastructure with Terraform, delivery with Argo CD
 
-`AWS EKS` `FastAPI` `Python` `Terraform` `Argo CD`
+<img src="https://img.shields.io/badge/AWS_EKS-FF9900?style=flat-square" alt="AWS EKS" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" /> <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD" />
 
-[View repo](https://github.com/maharshisrk/K8S-REPO-NAME)
+[View repo →](https://github.com/maharshisrk/K8S-REPO-NAME)
 
 </td>
 <td width="50%" valign="top">
 
 ### Airline Intelligence
-`Team project · built in 11 days`
+
+<img src="https://img.shields.io/badge/Team_project-Built_in_11_days-0A3069?style=flat-square" alt="Team project, built in 11 days" />
 
 Serverless analytics on US flight data, with a model that predicts delays and a dashboard to explore the results.
 
@@ -83,43 +97,47 @@ Serverless analytics on US flight data, with a model that predicts delays and a 
 - **Six-tab Streamlit dashboard** for the results
 - Runs for about **$0.40 a month** on AWS
 
-`AWS Lambda` `S3` `Athena` `Glue` `Python` `Streamlit`
+<img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square" alt="AWS Lambda" /> <img src="https://img.shields.io/badge/S3-569A31?style=flat-square" alt="S3" /> <img src="https://img.shields.io/badge/Athena-8C4FFF?style=flat-square" alt="Athena" /> <img src="https://img.shields.io/badge/Glue-232F3E?style=flat-square" alt="Glue" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
 
-[View repo](https://github.com/maharshisrk/AIRLINE-REPO-NAME)
+[View repo →](https://github.com/maharshisrk/AIRLINE-REPO-NAME)
 
 </td>
 </tr>
 </table>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A3069,50:2F81F7,100:1F883D&height=3&section=header" width="100%" alt="" />
+
 ## Tech stack
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
+<table>
+<tr><td><b>Cloud and IaC</b></td><td>
+<img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square" alt="AWS" /> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square" alt="Azure" /> <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" /> <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
+</td></tr>
+<tr><td><b>Containers and CI/CD</b></td><td>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD" /> <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</td></tr>
+<tr><td><b>Monitoring</b></td><td>
+<img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square" alt="CloudWatch" /> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" /> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+</td></tr>
+<tr><td><b>Systems and languages</b></td><td>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" /> <img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache" />
+</td></tr>
+<tr><td><b>Version control</b></td><td>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white" alt="Bitbucket" />
+</td></tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A3069,50:2F81F7,100:1F883D&height=3&section=header" width="100%" alt="" />
 
 ## GitHub stats
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=maharshisrk&show_icons=true&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=maharshisrk&layout=compact&hide_border=true" alt="Top languages" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=maharshisrk&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=2F81F7&icon_color=1F883D&text_color=8B949E" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=maharshisrk&layout=compact&hide_border=true&bg_color=00000000&title_color=2F81F7&text_color=8B949E" alt="Top languages" />
 </p>
 
-![GitHub streak](https://streak-stats.demolab.com/?user=maharshisrk&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=maharshisrk&hide_border=true&background=00000000&ring=2F81F7&fire=1F883D&currStreakLabel=2F81F7&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
+</p>
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=maharshisrk&theme=flat&no-frame=true&no-bg=true&margin-w=4)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A3069,50:2F81F7,100:1F883D&height=90&section=footer" width="100%" alt="" />
