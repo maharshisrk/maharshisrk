@@ -1,8 +1,8 @@
 <img align="left" width="190" src="https://github.com/maharshisrk.png" alt="Maharshi Patel" />
 
-<h1>Hi, I'm Maharshi Patel</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=1500&pause=100000&color=2F81F7&vCenter=true&repeat=false&width=520&height=55&lines=Hi%2C+I%27m+Maharshi+Patel" alt="Hi, I'm Maharshi Patel" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=2F81F7&vCenter=true&width=800&lines=Cloud+%26+DevOps+%7C+AWS+%C2%B7+Terraform+%C2%B7+Kubernetes;Ex+Systems+Administrator%2C+now+at+Northeastern;Looking+for+a+2027+co-op+or+internship" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=2F81F7&vCenter=true&width=520&lines=Cloud+%26+DevOps+%C2%B7+AWS+%C2%B7+Terraform+%C2%B7+Kubernetes;Ex+Systems+Admin%2C+now+at+Northeastern;Open+to+2027+co-ops+and+internships" alt="Typing intro" />
 
 Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 
@@ -43,6 +43,8 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 </table>
 
 > **Ask me about:** AWS, Linux servers, Terraform, or moving apps to Docker and Kubernetes
+>
+> **Outside work:** I play cricket and pickleball, game on my PS5, cook, and travel whenever I can
 
 ## Tech stack
 
