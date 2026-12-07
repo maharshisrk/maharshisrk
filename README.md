@@ -2,7 +2,7 @@
 
 <h1>Hi, I'm Maharshi Patel</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F81F7&vCenter=true&width=520&lines=Cloud+%26+DevOps+%7C+AWS+%C2%B7+Terraform+%C2%B7+Kubernetes;Ex+Systems+Administrator%2C+now+at+Northeastern;Looking+for+a+2027+co-op+or+internship" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=2F81F7&vCenter=true&width=800&lines=Cloud+%26+DevOps+%7C+AWS+%C2%B7+Terraform+%C2%B7+Kubernetes;Ex+Systems+Administrator%2C+now+at+Northeastern;Looking+for+a+2027+co-op+or+internship" alt="Typing intro" />
 
 Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 
@@ -36,7 +36,7 @@ ask_me_about: AWS, Linux servers, Terraform, moving apps to Docker and Kubernete
 ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo%20CD-%23EF7B4D.svg?style=for-the-badge&logo=argo&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
