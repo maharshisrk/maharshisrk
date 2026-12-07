@@ -17,16 +17,32 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 
 ## About me
 
-```yaml
-now:          Master's in Informatics @ Northeastern, graduating Dec 2027
-before:       3 years as a Systems Administrator at Krivy Commerce (AWS + Linux in production)
-building:     an AI-assisted Kubernetes incident response platform on AWS EKS
-looking_for:  Cloud, DevOps or SRE co-op / internship, spring or summer 2027
-learning:     AWS architecture, on my way to becoming a cloud architect
-best_fix:     cut incident response time from 45 minutes to under 15
-before_cloud: mechanical engineer in the automotive industry, worked with Tata Motors and Ford
-ask_me_about: AWS, Linux servers, Terraform, moving apps to Docker and Kubernetes
-```
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Right now
+
+- Studying for a **Master's in Informatics** at Northeastern, graduating Dec 2027
+- Building an **AI-assisted Kubernetes incident response platform** on AWS EKS
+- Learning **AWS architecture**, with the goal of becoming a cloud architect
+- Open to **cloud, DevOps or SRE co-ops and internships** for **spring or summer 2027**
+
+</td>
+<td width="50%" valign="top">
+
+### Before this
+
+- **3 years as a Systems Administrator** at Krivy Commerce, running AWS and Linux in production
+- Cut incident response time from **45 minutes to under 15** with CloudWatch monitoring
+- Lowered AWS spend by **25%** by moving apps onto Docker and Kubernetes
+- Started out as a **mechanical engineer** in the automotive industry, working with Tata Motors and Ford
+
+</td>
+</tr>
+</table>
+
+> **Ask me about:** AWS, Linux servers, Terraform, or moving apps to Docker and Kubernetes
 
 ## Tech stack
 
