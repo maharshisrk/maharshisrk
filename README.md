@@ -23,6 +23,7 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 
 > [!IMPORTANT]
 > Open to **cloud, DevOps or SRE co-ops and internships** for **spring or summer 2027**.
+> Authorized to work in the US, no sponsorship needed.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A3069,50:2F81F7,100:1F883D&height=3&section=header" width="100%" alt="" />
 
@@ -35,7 +36,7 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 ### Right now
 
 - Studying for a **Master's in Informatics** at Northeastern, graduating Dec 2027
-- Building an **AI-assisted Kubernetes incident response platform** on AWS EKS
+- Recently built an **AI-assisted Kubernetes incident response platform** on AWS EKS
 - Learning **AWS architecture**, with the goal of becoming a cloud architect
 
 </td>
@@ -72,7 +73,7 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 
 ### AI-Augmented Kubernetes Incident Response Platform
 
-<img src="https://img.shields.io/badge/Status-In_progress-BF8700?style=flat-square" alt="In progress" />
+<img src="https://img.shields.io/badge/Status-Completed-1F883D?style=flat-square" alt="Completed" />
 
 Finding the cause of a Kubernetes incident means checking several tools by hand. This platform gathers logs, metrics and cluster state and posts a **root-cause analysis with sources to Slack**.
 
@@ -97,7 +98,7 @@ Serverless analytics on US flight data, with a model that predicts delays and a 
 - **Six-tab Streamlit dashboard** for the results
 - Runs for about **$0.40 a month** on AWS
 
-<img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square" alt="AWS Lambda" /> <img src="https://img.shields.io/badge/S3-569A31?style=flat-square" alt="S3" /> <img src="https://img.shields.io/badge/Athena-8C4FFF?style=flat-square" alt="Athena" /> <img src="https://img.shields.io/badge/Glue-232F3E?style=flat-square" alt="Glue" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square" alt="AWS Lambda" /> <img src="https://img.shields.io/badge/S3-569A31?style=flat-square" alt="S3" /> <img src="https://img.shields.io/badge/Athena-8C4FFF?style=flat-square" alt="Athena" /> <img src="https://img.shields.io/badge/AWS_Glue-4D27AA?style=flat-square" alt="AWS Glue" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
 
 [View repo →](https://github.com/maharshisrk/AIRLINE-REPO-NAME)
 
