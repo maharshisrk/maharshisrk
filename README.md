@@ -52,6 +52,45 @@ Boston, MA &nbsp;·&nbsp; Master's in Informatics at Northeastern University
 >
 > **Outside work:** I play cricket and pickleball, game on my PS5, cook, and travel whenever I can
 
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AI-Augmented Kubernetes Incident Response Platform
+`In progress`
+
+Finding the cause of a Kubernetes incident means checking several tools by hand. This platform gathers logs, metrics and cluster state for you and posts a **root-cause analysis with sources to Slack**.
+
+- Pulls context from **Prometheus, Loki and the Kubernetes API**
+- Automatic fixes only run if they are on an **allowlist**
+- Infrastructure with Terraform, delivery with Argo CD
+
+`AWS EKS` `FastAPI` `Python` `Terraform` `Argo CD`
+
+[View repo](https://github.com/maharshisrk/K8S-REPO-NAME)
+
+</td>
+<td width="50%" valign="top">
+
+### Airline Intelligence
+`Team project · built in 11 days`
+
+Serverless analytics on US flight data, with a model that predicts delays and a dashboard to explore the results.
+
+- Trained a **Random Forest model on 3 million flight records** (AUC-ROC 0.67)
+- **Six-tab Streamlit dashboard** for the results
+- Runs for about **$0.40 a month** on AWS
+
+`AWS Lambda` `S3` `Athena` `Glue` `Python` `Streamlit`
+
+[View repo](https://github.com/maharshisrk/AIRLINE-REPO-NAME)
+
+</td>
+</tr>
+</table>
+
 ## Tech stack
 
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
